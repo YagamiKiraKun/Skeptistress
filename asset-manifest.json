@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Skeptistress/static/css/main.e6c13ad2.css",
+    "main.js": "/Skeptistress/static/js/main.2a89d91a.js",
+    "static/js/453.181abf6a.chunk.js": "/Skeptistress/static/js/453.181abf6a.chunk.js",
+    "static/media/logo.png": "/Skeptistress/static/media/logo.f8359fcffaca992e818a.png",
+    "index.html": "/Skeptistress/index.html",
+    "main.e6c13ad2.css.map": "/Skeptistress/static/css/main.e6c13ad2.css.map",
+    "main.2a89d91a.js.map": "/Skeptistress/static/js/main.2a89d91a.js.map",
+    "453.181abf6a.chunk.js.map": "/Skeptistress/static/js/453.181abf6a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.2a89d91a.js"
+  ]
+}
